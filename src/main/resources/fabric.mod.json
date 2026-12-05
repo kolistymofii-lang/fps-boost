@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsboost",
+  "version": "1.0.0",
+  "name": "FPS Boost",
+  "description": "Ставит лёгкие настройки для высокого FPS",
+  "environment": "client",
+  "entrypoints": { "client": ["com.fpsboost.FpsBoostClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": { "sodium": "*", "lithium": "*", "ferritecore": "*" }
+}
