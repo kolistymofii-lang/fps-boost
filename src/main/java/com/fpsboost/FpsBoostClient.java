@@ -21,3 +21,8 @@ public class FpsBoostClient implements ClientModInitializer {
             o.entityDistanceScaling().set(0.5);
             o.biomeBlendRadius().set(0);
             o.enableVsync().set(false);
+            o.framerateLimit().set(120);
+            o.save();
+        });
+    }
+}
